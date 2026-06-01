@@ -1,0 +1,24 @@
+# Android
+NumberBook/.gradle/
+NumberBook/build/
+NumberBook/app/build/
+NumberBook/local.properties
+NumberBook/.idea/
+NumberBook/*.iml
+NumberBook/app/*.iml
+NumberBook/captures/
+NumberBook/.externalNativeBuild/
+NumberBook/.cxx/
+
+# PHP
+numberbook-api/config/config.local.php
+
+# OS
+*.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
